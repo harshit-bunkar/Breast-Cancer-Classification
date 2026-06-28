@@ -1,0 +1,44 @@
+Create a professional, presentation-ready PowerPoint of EXACTLY 10 slides for a
+machine learning internship project. Use a clean modern design suited to the
+"Healthcare / Deep Learning" theme. Keep text concise with bullet points and suggest a relevant
+icon or simple chart for each slide.
+
+PROJECT TITLE: Breast Cancer Classification Using Neural Networks
+
+Slide 1 - Title slide:
+  Title: "Breast Cancer Classification Using Neural Networks"
+  Internship Project - Artificial Intelligence Domain
+  Submitted By: Harshit
+  College: Vijay Patil School of Management, Navi Mumbai
+  Course: Master of Business Administration (MBA)
+  Organization: Naviotech Solution Pvt. Ltd.
+  Date: June 2026
+
+Slide 2 - Introduction: Background on the problem in healthcare / deep learning and how AI/ML
+  helps. End with the objective: To build a Neural Network model that classifies breast tumors as malignant (cancerous) or benign (non-cancerous) using diagnostic measurements.
+
+Slide 3 - Problem Statement: To build a Neural Network model that classifies breast tumors as malignant (cancerous) or benign (non-cancerous) using diagnostic measurements. List 3-4 challenges.
+
+Slide 4 - Dataset Information: The Breast Cancer Wisconsin diagnostic dataset, loaded directly from scikit-learn. It contains 569 patient records, each with 30 numeric features computed from digitized images of a breast mass.
+  Key features: Mean Radius, Mean Texture, Mean Perimeter, Mean Area, Mean Smoothness, Mean Compactness.
+  Target: 0 = Malignant (cancerous), 1 = Benign (non-cancerous)
+
+Slide 5 - Tools & Technologies: Python, NumPy, Pandas, Matplotlib, Scikit-Learn, TensorFlow, Keras, Google Colab / Jupyter Notebook.
+
+Slide 6 - Data Preprocessing: data loading, cleaning, feature preparation,
+  train-test split. Mention why preprocessing improves results.
+
+Slide 7 - Neural Network Architecture: Input layer, hidden layers (ReLU), output layer (Sigmoid/Softmax). Show as a simple left-to-right flow diagram.
+Slide 8 - Model Building & Training: Algorithm used is Artificial Neural Network (ANN) built with TensorFlow & Keras. Briefly
+  explain how it is trained on the training data.
+
+Slide 9 - Results & Performance: Present these real results as stat cards or a bar chart:
+  - Test Accuracy: 97.4%
+  - Training Accuracy: ~97%
+  Add one line: "The trained neural network achieved approximately 97.4% accuracy on the unseen test data, correctly distinguishing malignant from benign tumors. The model was trained over multiple epochs with the standardized feature set."
+
+Slide 10 - Conclusion & Future Scope + a "Thank You" line.
+  Conclusion: the model works well and supports decision-making.
+  Future scope: larger datasets, advanced models, real-time deployment.
+
+Make it visually engaging and ready to present.
